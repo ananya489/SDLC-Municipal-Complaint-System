@@ -1,0 +1,4 @@
+import { Link } from "react-router-dom";
+export default function Landing() {
+  return <div className="public-page"><header className="public-nav"><div className="brand"><span>MC</span><b>Municipal Complaint Portal</b></div><div><Link className="button secondary" to="/login">Login</Link><Link className="button" to="/register">Register as Citizen</Link></div></header><section className="hero"><div><p className="eyebrow">CITY SERVICES</p><h1>Report civic issues.<br/>Track every resolution.</h1><p>Submit, monitor and resolve municipal complaints through one transparent service portal.</p><Link className="button" to="/register">Submit a Complaint</Link></div><div className="hero-card"><b>3-step service</b><ol><li>Report the issue</li><li>Municipal review</li><li>Verified resolution</li></ol></div></section></div>;
+}
