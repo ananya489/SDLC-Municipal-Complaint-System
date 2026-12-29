@@ -222,6 +222,22 @@ The system can be extended with advanced features such as:
 
 ---
 
+## 🏃 Agile Sprint Board
+
+We follow Scrum. Our backlog is managed in GitHub Projects.
+
+**Sprint board:** [Municipal Complaint Sprint Board](https://github.com/users/aashichaudharyyy/projects/2)
+
+| Sprint | Goal | Status |
+|---|---|---|
+| 0 | Planning, requirements and documentation | ✅ Done |
+| 1 | System design | 🔄 Next |
+| 2 | Citizen complaint features | ⏳ Planned |
+| 3 | Admin features | ⏳ Planned |
+| 4 | Testing, review and demo | ⏳ Planned |
+
+![Sprint board](images/sprint-board.png)
+
 ## 👨‍💻 Project Status
 
 **Current Phase:** Requirements & Documentation
