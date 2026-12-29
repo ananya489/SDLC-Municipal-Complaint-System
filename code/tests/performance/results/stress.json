@@ -1,0 +1,227 @@
+{
+  "mode": "stress",
+  "date": "2026-12-29T17:44:21.522Z",
+  "criteria": {
+    "p95Ms": 3000,
+    "errorPercent": 1
+  },
+  "machine": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "threads": 20,
+    "memoryGb": 24,
+    "os": "Windows 11 Home Single Language",
+    "node": "v24.21.0"
+  },
+  "dataset": 1000,
+  "stages": [
+    {
+      "users": 25,
+      "requests": 1302,
+      "perSecond": 254.8,
+      "averageMs": 96.6,
+      "p50Ms": 85.1,
+      "p95Ms": 208.2,
+      "p99Ms": 279.4,
+      "maxMs": 335.7,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 452
+    },
+    {
+      "users": 50,
+      "requests": 1254,
+      "perSecond": 238.9,
+      "averageMs": 204.1,
+      "p50Ms": 202.8,
+      "p95Ms": 343.1,
+      "p99Ms": 402,
+      "maxMs": 444.3,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 456
+    },
+    {
+      "users": 100,
+      "requests": 1131,
+      "perSecond": 206.5,
+      "averageMs": 467.3,
+      "p50Ms": 448.2,
+      "p95Ms": 814.5,
+      "p99Ms": 920.1,
+      "maxMs": 963.3,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 464
+    },
+    {
+      "users": 200,
+      "requests": 1382,
+      "perSecond": 233.4,
+      "averageMs": 795.3,
+      "p50Ms": 792.6,
+      "p95Ms": 1186.4,
+      "p99Ms": 1236.1,
+      "maxMs": 1316.5,
+      "errors": 1,
+      "errorPercent": 0.1,
+      "errorTypes": {
+        "500 Submit complaint": 1
+      },
+      "pass": true,
+      "serverMemoryMb": 527
+    },
+    {
+      "users": 400,
+      "requests": 1311,
+      "perSecond": 202.4,
+      "averageMs": 1762.7,
+      "p50Ms": 1758.5,
+      "p95Ms": 2691.7,
+      "p99Ms": 2984.4,
+      "maxMs": 3199.6,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 670
+    },
+    {
+      "users": 600,
+      "requests": 1482,
+      "perSecond": 197.3,
+      "averageMs": 2561.5,
+      "p50Ms": 2540.1,
+      "p95Ms": 4594.6,
+      "p99Ms": 4822.5,
+      "maxMs": 4989.5,
+      "errors": 112,
+      "errorPercent": 7.6,
+      "errorTypes": {
+        "ECONNREFUSED Own complaint list": 32,
+        "ECONNREFUSED Notifications": 16,
+        "ECONNREFUSED Citizen dashboard": 23,
+        "ECONNREFUSED Complaint details": 23,
+        "ECONNREFUSED Submit complaint": 12,
+        "ECONNREFUSED Officer full list": 6
+      },
+      "pass": false,
+      "serverMemoryMb": 1016
+    },
+    {
+      "users": 800,
+      "requests": 2163,
+      "perSecond": 242.7,
+      "averageMs": 2521.8,
+      "p50Ms": 2689.4,
+      "p95Ms": 5171.1,
+      "p99Ms": 5906.2,
+      "maxMs": 6158.2,
+      "errors": 520,
+      "errorPercent": 24,
+      "errorTypes": {
+        "ECONNREFUSED Own complaint list": 128,
+        "ECONNREFUSED Notifications": 86,
+        "ECONNREFUSED Complaint details": 111,
+        "ECONNREFUSED Citizen dashboard": 128,
+        "ECONNREFUSED Officer full list": 30,
+        "ECONNREFUSED Submit complaint": 37
+      },
+      "pass": false,
+      "serverMemoryMb": 1053
+    }
+  ],
+  "recovery": {
+    "users": 25,
+    "requests": 123,
+    "perSecond": 19.2,
+    "averageMs": 16.6,
+    "p50Ms": 9.3,
+    "p95Ms": 83.7,
+    "p99Ms": 90.7,
+    "maxMs": 92.6,
+    "errors": 0,
+    "errorPercent": 0,
+    "pass": true,
+    "serverMemoryMb": 1050
+  },
+  "loginBurst": [
+    {
+      "simultaneousLogins": 1,
+      "requests": 1,
+      "perSecond": 4.4,
+      "averageMs": 226.6,
+      "p50Ms": 226.6,
+      "p95Ms": 226.6,
+      "p99Ms": 226.6,
+      "maxMs": 226.6,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "otherRequestMs": 2.4
+    },
+    {
+      "simultaneousLogins": 5,
+      "requests": 5,
+      "perSecond": 4.6,
+      "averageMs": 1079.4,
+      "p50Ms": 1092.1,
+      "p95Ms": 1092.3,
+      "p99Ms": 1092.3,
+      "maxMs": 1092.3,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "otherRequestMs": 103.2
+    },
+    {
+      "simultaneousLogins": 10,
+      "requests": 10,
+      "perSecond": 4.6,
+      "averageMs": 2161.5,
+      "p50Ms": 2195.6,
+      "p95Ms": 2196.2,
+      "p99Ms": 2196.2,
+      "maxMs": 2196.2,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "otherRequestMs": 311.1
+    },
+    {
+      "simultaneousLogins": 20,
+      "requests": 20,
+      "perSecond": 4.6,
+      "averageMs": 4330.5,
+      "p50Ms": 4384.9,
+      "p95Ms": 4385.6,
+      "p99Ms": 4385.7,
+      "maxMs": 4385.7,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false,
+      "otherRequestMs": 409.9
+    },
+    {
+      "simultaneousLogins": 40,
+      "requests": 40,
+      "perSecond": 4.5,
+      "averageMs": 8608,
+      "p50Ms": 8800.4,
+      "p95Ms": 8802.7,
+      "p99Ms": 8802.9,
+      "maxMs": 8802.9,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false,
+      "otherRequestMs": 1928.6
+    }
+  ],
+  "rateLimit": {
+    "sent": 310,
+    "accepted": 300,
+    "refused429": 10,
+    "firstRefused": 301
+  }
+}

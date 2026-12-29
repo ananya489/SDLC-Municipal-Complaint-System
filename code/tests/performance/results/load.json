@@ -1,0 +1,160 @@
+{
+  "mode": "load",
+  "date": "2026-12-29T19:00:09.185Z",
+  "criteria": {
+    "p95Ms": 3000,
+    "errorPercent": 1
+  },
+  "machine": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "threads": 20,
+    "memoryGb": 24,
+    "os": "Windows 11 Home Single Language",
+    "node": "v24.21.0"
+  },
+  "volume": [
+    {
+      "complaints": 100,
+      "responseKb": 64,
+      "p50Ms": 10.8,
+      "p95Ms": 17.3
+    },
+    {
+      "complaints": 1000,
+      "responseKb": 638,
+      "p50Ms": 51.9,
+      "p95Ms": 86.8
+    },
+    {
+      "complaints": 5000,
+      "responseKb": 3199,
+      "p50Ms": 219.8,
+      "p95Ms": 263.5
+    }
+  ],
+  "dataset": 5000,
+  "stages": [
+    {
+      "users": 10,
+      "requests": 119,
+      "perSecond": 8.9,
+      "averageMs": 33.9,
+      "p50Ms": 8.7,
+      "p95Ms": 224.3,
+      "p99Ms": 254.4,
+      "maxMs": 280.8,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 466
+    },
+    {
+      "users": 25,
+      "requests": 294,
+      "perSecond": 22.1,
+      "averageMs": 47,
+      "p50Ms": 8.7,
+      "p95Ms": 257.1,
+      "p99Ms": 346.3,
+      "maxMs": 370.3,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": true,
+      "serverMemoryMb": 471
+    },
+    {
+      "users": 50,
+      "requests": 303,
+      "perSecond": 22.4,
+      "averageMs": 993,
+      "p50Ms": 320.6,
+      "p95Ms": 4811.5,
+      "p99Ms": 5149.9,
+      "maxMs": 5287.6,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false,
+      "serverMemoryMb": 588
+    }
+  ],
+  "byAction": [
+    {
+      "action": "Citizen dashboard",
+      "requests": 80,
+      "perSecond": 6.7,
+      "averageMs": 1093.6,
+      "p50Ms": 345.7,
+      "p95Ms": 4836.2,
+      "p99Ms": 5149.9,
+      "maxMs": 5149.9,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    },
+    {
+      "action": "Own complaint list",
+      "requests": 71,
+      "perSecond": 5.9,
+      "averageMs": 841.2,
+      "p50Ms": 258,
+      "p95Ms": 4454.5,
+      "p99Ms": 4836,
+      "maxMs": 4836,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    },
+    {
+      "action": "Complaint details",
+      "requests": 56,
+      "perSecond": 4.7,
+      "averageMs": 1059,
+      "p50Ms": 266.5,
+      "p95Ms": 4811.5,
+      "p99Ms": 5102.1,
+      "maxMs": 5102.1,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    },
+    {
+      "action": "Notifications",
+      "requests": 38,
+      "perSecond": 3.2,
+      "averageMs": 561.2,
+      "p50Ms": 147.2,
+      "p95Ms": 4379.9,
+      "p99Ms": 4897.4,
+      "maxMs": 4897.4,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    },
+    {
+      "action": "Submit complaint",
+      "requests": 40,
+      "perSecond": 3.3,
+      "averageMs": 967.9,
+      "p50Ms": 356.9,
+      "p95Ms": 4648.2,
+      "p99Ms": 4962,
+      "maxMs": 4962,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    },
+    {
+      "action": "Officer full list",
+      "requests": 18,
+      "perSecond": 1.5,
+      "averageMs": 1907.4,
+      "p50Ms": 679.5,
+      "p95Ms": 5287.6,
+      "p99Ms": 5287.6,
+      "maxMs": 5287.6,
+      "errors": 0,
+      "errorPercent": 0,
+      "pass": false
+    }
+  ]
+}

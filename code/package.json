@@ -9,9 +9,15 @@
     "build": "npm run build --workspace client",
     "start": "npm run start --workspace server",
     "seed": "npm run seed --workspace server",
-    "test": "npm run test --workspace server",
+    "test": "npm run test --workspace server && npm run test:client",
+    "test:client": "vitest run --root client",
     "test:unit": "npm run test:unit --workspace server",
     "test:integration": "npm run test:integration --workspace server",
+    "test:functional": "npm run test:functional --workspace server",
+    "test:regression": "npm run test:regression --workspace server",
+    "test:defects": "npm run test:defects --workspace server",
+    "perf:load": "node tests/performance/perf-test.js load",
+    "perf:stress": "node tests/performance/perf-test.js stress",
     "load:test": "node tests/performance/load-test.js"
   },
   "devDependencies": {
