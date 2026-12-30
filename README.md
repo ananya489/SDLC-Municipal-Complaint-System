@@ -236,7 +236,6 @@ We follow Scrum. Our backlog is managed in GitHub Projects.
 | 3 | Admin features | ⏳ Planned |
 | 4 | Testing, review and demo | ⏳ Planned |
 
-![Sprint board](images/sprint-board.png)
 
 ## 👨‍💻 Project Status
 
